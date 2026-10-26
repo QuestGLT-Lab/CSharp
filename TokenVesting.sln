@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{C29596F6-B8F1-45D6-88C7-D13D72EC0A68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TokenVesting.Api", "backend\TokenVesting.Api\TokenVesting.Api.csproj", "{8CE41C5F-0FE0-4A98-BC23-70FA230BB224}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TokenVesting.Tests", "backend\TokenVesting.Tests\TokenVesting.Tests.csproj", "{E0042385-D677-45D5-8D74-475E1A43E96E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CE41C5F-0FE0-4A98-BC23-70FA230BB224}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CE41C5F-0FE0-4A98-BC23-70FA230BB224}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CE41C5F-0FE0-4A98-BC23-70FA230BB224}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CE41C5F-0FE0-4A98-BC23-70FA230BB224}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0042385-D677-45D5-8D74-475E1A43E96E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0042385-D677-45D5-8D74-475E1A43E96E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0042385-D677-45D5-8D74-475E1A43E96E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0042385-D677-45D5-8D74-475E1A43E96E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8CE41C5F-0FE0-4A98-BC23-70FA230BB224} = {C29596F6-B8F1-45D6-88C7-D13D72EC0A68}
+		{E0042385-D677-45D5-8D74-475E1A43E96E} = {C29596F6-B8F1-45D6-88C7-D13D72EC0A68}
+	EndGlobalSection
+EndGlobal
